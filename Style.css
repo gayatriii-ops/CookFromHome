@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff4e6, #ffe0b2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 34px;
+    color: #d35400;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #333;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ffd1a3;
+    border-radius: 14px;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #f39c12;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background: #e67e22;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d35400;
+}
+#results {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.result-title {
+    color: #d35400;
+    margin-bottom: 18px;
+}
+
+.recipe-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.recipe-icon {
+    font-size: 42px;
+    display: flex;
+    align-items: center;
+}
+
+.recipe-info {
+    flex: 1;
+}
+
+.recipe-info h3 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.recipe-info p {
+    color: #777;
+    margin-bottom: 6px;
+}
+.recipe-details {
+    background: white;
+    border-radius: 22px;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.big-icon {
+    font-size: 65px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.recipe-details h2 {
+    color: #d35400;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.recipe-meta {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.recipe-details h3 {
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.detail-text {
+    color: #666;
+    line-height: 1.7;
+}
+
+.back-btn {
+    width: auto;
+    padding: 10px 16px;
+    background: #555;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background: #333;
+}
+
+.items {
+    font-size: 14px;
+}
+
+.view-btn {
+    width: auto;
+    padding: 9px 15px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.message {
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    box-sizing: border-box;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+    max-width: 620px;
+    margin: 40px auto;
+}
+
+input,
+button {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+#results {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 25px;
+}
+
+.recipe-card,
+.full-recipe {
+    width: 100%;
+    max-width: 100%;
+}}
+/* ✨ Recipe Card Animation */
+.recipe-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔘 View Recipe Button */
+.view-btn {
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.view-btn:hover {
+    transform: scale(1.04);
+}
+
+/* 🍽️ Result Title */
+.result-title {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 26px;
+}
+
+/* 💬 Messages */
+.message {
+    text-align: center;
+    font-weight: bold;
+    margin: 20px;
+}
+
+/* 🔙 Back Buttons */
+.back-btn {
+    transition: transform 0.2s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-4px);
+}
+/* ✨ CookFromHome Premium Touch */
+
+h1 {
+    letter-spacing: -1px;
+}
+
+.logo {
+    animation: float 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+button {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+input {
+    transition: 0.2s ease;
+}
+
+input:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 126, 34, 0.15);
+}
+
+.recipe-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recipe-card:active {
+    transform: scale(0.98);
+}
